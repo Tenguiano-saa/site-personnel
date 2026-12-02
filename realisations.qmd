@@ -5,7 +5,7 @@ embed-resources: true
 
 ## Réalisation 1 : trace du portfolio
 
-**Contexte :** En semaine 09 du cours STT-6230, j'ai essauyé d'écrire une fonction R qui indique si deux entiers strictement positifs sont premiers entre eux, c'est-à-dire si leur PGCD vaut 1.
+**Contexte :** En semaine 09 du cours STT-6230, j'ai essayé d'écrire une fonction R qui indique si deux entiers strictement positifs sont premiers entre eux, c'est-à-dire si leur PGCD vaut 1.
 
 **Production :** Une fonction `premiers_entre_eux()` qui renvoie `TRUE` ou `FALSE`. Elle contient une fonction interne `pgcd()` qui applique l'algorithme d'Euclide. Elle vérifie aussi ses entrées et arrête l'exécution avec un message clair si un nombre est négatif, nul ou non entier.
 

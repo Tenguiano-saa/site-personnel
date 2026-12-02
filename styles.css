@@ -1,119 +1,282 @@
-/* Ajustements du gabarit */
+/* Apparence inspirée du modèle N « Journey » :
+   un chemin vertical relie les sections numérotées 01, 02, 03… */
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #f6f7f2;
+  --surface: #ffffff;
+  --surface-2: #eef0e9;
+  --text: #1a2119;
+  --muted: #676c64;
+  --line: #dcddd8;
+  --accent: #2f6b3a;     /* vert */
+  --accent2: #9a5b06;    /* ambre */
+  --shadow: 0 1px 2px rgba(20,20,30,.05), 0 8px 24px rgba(20,20,30,.07);
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
 body {
-  line-height: 1.6;
+  background:
+    radial-gradient(700px 400px at 100% 0%, rgba(154, 91, 6, .14), transparent 70%),
+    radial-gradient(600px 500px at 0% 40%, rgba(47, 107, 58, .10), transparent 70%),
+    #e2e9e0;
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.65;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--accent); text-decoration-thickness: 2px; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; color: var(--text); letter-spacing: -0.01em; }
+h3 { font-size: 1.25rem; margin-top: 1.6rem; }
+
+/* ----- Barre du haut ----- */
+.navbar {
+  background: rgba(226, 233, 224, 0.88) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  box-shadow: none;
+}
+.navbar .navbar-title {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--text) !important;
+}
+.navbar .nav-link {
+  color: var(--muted) !important;
+  font-size: 0.92rem;
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem !important;
+}
+.navbar .nav-link:hover { color: var(--text) !important; }
+.navbar .nav-link.active {
+  background: var(--accent);
+  color: #fff !important;
+}
+.navbar-toggler { border-color: var(--line); }
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%231a2119' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
-h1,
-h2,
-h3 {
-  letter-spacing: 0;
+/* ----- Titre des pages intérieures ----- */
+#title-block-header { margin: 2.5rem 0 2.5rem 72px; }
+#title-block-header h1.title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.1;
 }
 
-/* Police */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
-body {
-  font-family: 'Inter', sans-serif;
+/* ----- Le chemin vertical ----- */
+body:not(.accueil) main.content { position: relative; max-width: 960px; }
+body:not(.accueil) main.content::before {
+  content: "";
+  position: absolute;
+  left: 21px; top: 0; bottom: 0;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(to bottom, transparent, var(--accent) 6%, var(--accent2) 50%, var(--accent) 94%, transparent);
+  opacity: 0.85;
 }
 
-/* Couleur d'accent (bleu Université Laval) */
-h2 {
-  color: #003C71;
-  border-bottom: 2px solid #003C71;
-  padding-bottom: 0.3rem;
+/* ----- Sections numérotées ----- */
+main.content { counter-reset: etape; }
+section.level2 {
+  position: relative;
+  padding: 0 0 26px 72px;
+  margin-bottom: 56px;
 }
-
-a {
-  color: #003C71;
+section.level2 > h2 {
+  position: relative;
+  counter-increment: etape;
+  min-height: 44px;
+  display: flex; align-items: center;
+  margin: 0 0 20px;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  border: 0;
+  padding: 0;
+  color: var(--text);
 }
-
-a:hover {
-  color: #00263f;
-}
-
-/* Photo de profil arrondie */
-.profile-pic {
+section.level2 > h2::before {
+  content: counter(etape, decimal-leading-zero);
+  position: absolute;
+  left: -70px; top: 50%;
+  transform: translateY(-50%);
+  width: 40px; height: 40px;
   border-radius: 50%;
-  width: 180px;
+  display: grid; place-items: center;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 5px #e2e9e0;
+  color: var(--accent);
+  font: 600 0.8rem/1 var(--sans);
+}
+/* Carte blanche derrière le contenu de chaque section */
+section.level2::after {
+  content: "";
+  position: absolute;
+  left: 72px; right: 0; top: 64px; bottom: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  z-index: 0;
+}
+section.level2 > :not(h2) {
+  position: relative;
+  z-index: 1;
+  margin-left: 28px;
+  margin-right: 28px;
+}
+section.level2 > h2 + * { margin-top: 46px; }
+section.level2 > :last-child { margin-bottom: 0; }
+
+/* ----- Accueil : bandeau d'ouverture ----- */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 40px;
+  align-items: center;
+  margin: 3rem 0 4rem 72px;
+}
+.hero .eyebrow {
   display: block;
-  margin: 0 auto 1.5rem auto;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-
-.timeline-item {
-  border-left: 3px solid #003C71;
-  padding-left: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.timeline-date {
+  color: var(--accent);
+  font-size: 0.75rem;
   font-weight: 600;
-  color: #003C71;
-  font-size: 0.9rem;
-  display: block;
-  margin-bottom: 0.2rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
 }
-
-.profile-box {
-  background-color: #f4f6f8;
-  border-left: 4px solid #003C71;
-  padding: 1.2rem 1.5rem;
-  margin-bottom: 2rem;
-  border-radius: 4px;
-  font-size: 1.05rem;
-  line-height: 1.6;
+.hero h1 {
+  font-size: clamp(2.6rem, 6.5vw, 4.4rem);
+  line-height: 1.02;
+  margin: 0 0 0.9rem;
 }
-
-/* Badge de statut */
-.status-badge {
-  display: inline-block;
-  background-color: #003C71;
-  color: white;
-  padding: 0.3rem 0.8rem;
-  border-radius: 20px;
-  font-size: 0.85rem;
+.hero .headline {
+  color: var(--accent);
   font-weight: 600;
+  font-size: 1.1rem;
   margin-bottom: 1rem;
 }
-
-/* Badges type de communication */
-.badge-oral {
-  display: inline-block;
-  background-color: #2E8B57;
-  color: white;
-  padding: 0.25rem 0.7rem;
-  border-radius: 12px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
+.hero .intro { font-family: var(--serif); font-size: 1.12rem; max-width: 36em; }
+.hero .photo {
+  width: 220px; height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 5px solid var(--surface);
+  box-shadow: 0 0 0 3px var(--accent), var(--shadow);
 }
-
-.badge-poster {
-  display: inline-block;
-  background-color: #C96442;
-  color: white;
-  padding: 0.25rem 0.7rem;
-  border-radius: 12px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
+.boutons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.4rem; }
+.boutons a {
+  display: inline-flex; align-items: center;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 500; font-size: 0.92rem;
+  text-decoration: none;
 }
+.boutons a:first-child { background: var(--accent); border-color: var(--accent); color: #fff; }
+.boutons a:hover { border-color: var(--accent); }
 
-/* Badges compétences */
+/* ----- Étiquettes de compétences ----- */
 .skill-tag {
   display: inline-block;
-  background-color: #f0f2f5;
-  color: #003C71;
-  border: 1px solid #003C71;
-  padding: 0.3rem 0.8rem;
-  border-radius: 16px;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
   font-size: 0.85rem;
-  margin: 0.2rem;
+  margin: 0.18rem 0.1rem;
 }
-.banner-img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: 1.5rem;
+
+/* ----- Frise (formations et expériences) : chaque étape est posée sur le chemin ----- */
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  column-gap: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 1rem 1.25rem 0.4rem;
+  margin-bottom: 0.9rem;
+  box-shadow: var(--shadow);
 }
+.timeline-item > * { grid-column: 2; }
+.timeline-item > p:first-child { grid-column: 1; grid-row: 1 / span 4; margin: 0; }
+/* Point sur le chemin vertical, relié à la carte par un trait */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -84px; top: 1.3rem;
+  width: 13px; height: 13px;
+  border-radius: 50%;
+  background: #e2e9e0;
+  border: 3px solid var(--accent2);
+  box-shadow: 0 0 0 4px #e2e9e0;
+  z-index: 2;
+}
+.timeline-item::after {
+  content: "";
+  position: absolute;
+  left: -71px; top: calc(1.3rem + 6px);
+  width: 71px; height: 1px;
+  background: var(--line);
+}
+.timeline-date {
+  display: block;
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--accent2);
+  font-size: 0.95rem;
+}
+/* La frise sort de la carte blanche de la section pour rejoindre le chemin */
+section.level2:has(.timeline-item)::after { display: none; }
+section.level2:has(.timeline-item) > :not(h2) { margin-left: 0; margin-right: 0; }
+section.level2:has(.timeline-item) .timeline-item::before { left: -56px; }
+section.level2:has(.timeline-item) .timeline-item::after { left: -43px; width: 43px; }
+
+/* ----- Badges de communications ----- */
+.badge-oral, .badge-poster, .status-badge {
+  display: inline-block;
+  color: #fff;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+.badge-oral, .status-badge { background: var(--accent); }
+.badge-poster { background: var(--accent2); }
+
+/* ----- Pied de page ----- */
+.nav-footer { background: transparent; border-top: 1px solid var(--line); color: var(--muted); }
+
+/* ----- Téléphone ----- */
+@media (max-width: 700px) {
+  body:not(.accueil) main.content::before { left: 11px; }
+  section.level2 { padding-left: 40px; }
+  section.level2::after { left: 40px; }
+  section.level2 > h2::before { left: -48px; width: 32px; height: 32px; }
+  section.level2 > :not(h2) { margin-left: 18px; margin-right: 18px; }
+  #title-block-header { margin-left: 40px; }
+  .hero { grid-template-columns: 1fr; margin-left: 40px; gap: 24px; }
+  .hero .photo { width: 150px; height: 150px; grid-row: 1; }
+  .timeline-item { grid-template-columns: 1fr; }
+  .timeline-item > *, .timeline-item > p:first-child { grid-column: 1; grid-row: auto; }
+  section.level2:has(.timeline-item) .timeline-item::before { left: -33px; width: 11px; height: 11px; border-width: 2px; }
+  section.level2:has(.timeline-item) .timeline-item::after { left: -22px; width: 22px; }
+}
+
+/* L'accueil a son propre bandeau : on cache le titre automatique */
+.accueil #title-block-header { display: none; }
+section.level2 a { overflow-wrap: anywhere; }
+@media (max-width: 700px) { .hero > p { grid-row: 1; } }
+
+html { background: #e2e9e0; }
+body { background-repeat: no-repeat !important; background-color: #e2e9e0 !important; }

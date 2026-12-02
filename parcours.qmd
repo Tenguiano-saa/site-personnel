@@ -11,7 +11,7 @@ Mon parcours s'est construit principalement en Afrique de l'Ouest, avec un fil c
 
 **Programmation et science des données**
 
-[R et tidyverse]{.skill-tag} [Quarto]{.skill-tag} [Git et GitHub]{.skill-tag} [Visualisation de données]{.skill-tag} [Lunix]{.skill-tag}
+[R et tidyverse]{.skill-tag} [Quarto]{.skill-tag} [Git et GitHub]{.skill-tag} [Visualisation de données]{.skill-tag} [Linux]{.skill-tag}
 
 **Analyse statistique et modélisation**
 

@@ -1,13 +1,18 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - projets/
+    - assets/
+    - images/
+    - favicon.svg
 
 lang: fr
 
 website:
-  title: "Saa Moussa TENGUIANO"
+  title: "Saa Moussa Tenguiano"
   navbar:
-    left:
+    right:
       - text: "Accueil"
         href: index.qmd
       - text: "Parcours"
@@ -18,10 +23,12 @@ website:
         href: realisations.qmd
       - text: "IA"
         href: declaration-ia.qmd
+  page-footer:
+    left: "© 2026 Saa Moussa Tenguiano"
 
 format:
   html:
-    theme: flatly
+    theme: cosmo
     css: styles.css
-    toc: true
+    toc: false
     embed-resources: true

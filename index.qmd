@@ -1,27 +1,281 @@
 ---
-title: "Saa Moussa TENGUIANO"
-embed-resources: true
+title: "Saa Moussa Tenguiano"
+pagetitle: "Saa Moussa Tenguiano"
+page-layout: custom
+body-classes: accueil
+css: [styles.css, journey.css]
+include-after-body: journey.js.html
 ---
 
-![](picture.jpeg){.profile-pic fig-alt="Photo de Saa Moussa Tenguiano"}
+```{=html}
+<main id="main" class="jo-main">
 
-## Présentation
+<section class="jo-hero wrap" id="home" aria-labelledby="hero-title">
+<figure class="jo-photo"><img src="images/photo.jpg" alt="Photo de Saa Moussa Tenguiano" width="400" height="400"></figure>  <p class="jo-start">Point de départ · Québec, Canada</p>
+  <h1 id="hero-title">Saa Moussa Tenguiano</h1>
+  <p class="role">Étudiant à la maîtrise en biostatistique, génétique statistique</p>
+<div class="pitch"><p>Je développe des tests d&rsquo;association de <strong>variants rares</strong> dans des familles qui tiennent compte de l&rsquo;effet modifiant des <strong>scores de risque polygéniques</strong>.</p></div>  <div class="actions">
+<a class="btn btn-primary" href="#contact"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>Me contacter</span></a><a class="btn btn-icon" href="https://www.linkedin.com/in/saa-moussa-tenguiano-713b12195" rel="noopener" target="_blank" aria-label="LinkedIn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a class="btn btn-icon" href="https://github.com/Tenguiano-saa" rel="noopener" target="_blank" aria-label="GitHub"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>    </div>
+  <span class="jo-scroll" aria-hidden="true"></span>
+</section>
 
-Je suis étudiant à la maîtrise avec recherche en biostatistique à l'Université Laval (Québec, Canada). Mon projet de recherche porte sur **_la prise en compte de l'effet modifiant des scores de risque polygéniques lors des tests d'association de variants rares avec un trait dans des familles_**.
+<section class="section wrap" id="about" aria-labelledby="about-title">
+  <header class="section-head">
+  <span class="section-num" aria-hidden="true">01</span>
+  <h2 id="about-title">À propos</h2>
+</header>
+  <div class="about-grid">
+    <div class="prose prose-lead"><p>Je suis étudiant à la maîtrise avec recherche en biostatistique à l&rsquo;Université Laval (Québec, Canada). Mon projet de recherche porte sur <strong>la prise en compte de l&rsquo;effet modifiant des scores de risque polygéniques lors des tests d&rsquo;association de variants rares avec un trait dans des familles</strong>.</p>
+<p>Avant de rejoindre l&rsquo;Université Laval, j&rsquo;ai étudié à l&rsquo;ENSAE Dakar et à l&rsquo;Université Paris Dauphine-PSL, puis j&rsquo;ai travaillé comme statisticien à l&rsquo;Institut National de la Statistique en Guinée et comme chargé d&rsquo;enseignement à l&rsquo;Université de Kindia.</p>
+<p>Mes intérêts : la biostatistique et la génétique statistique, la programmation R et la science des données, et les méthodes quantitatives au service de la décision publique.</p></div>
+    <aside class="glance" aria-label="En bref">
+      <p class="glance-title">En bref</p>
+      <div class="glance-stats">
+<div><b>4</b><span>expériences</span></div><div><b>4</b><span>projets</span></div>      </div>
+      <dl>
+<div><dt>Localisation</dt><dd>Québec, Canada</dd></div><div><dt>E-mail</dt><dd><a href="mailto:saa-moussa.tenguiano.1@ulaval.ca">saa-moussa.tenguiano.1@ulaval.ca</a></dd></div>      </dl>
+    </aside>
+  </div>
+</section>
 
-Avant de rejoindre l'Université Laval, j'ai étudié à l'ENSAE Dakar et à l'Université Paris Dauphine-PSL, puis j'ai travaillé comme statisticien à l'Institut National de la Statistique en Guinée et comme chargé d'enseignement à l'Université de Kindia.
+<section class="section wrap" id="experiences" aria-labelledby="experiences-title">
+  <header class="section-head">
+  <span class="section-num" aria-hidden="true">02</span>
+  <h2 id="experiences-title">Expériences</h2>
+</header>
+  <ol class="timeline">
+    <li class="tl-item">
+      <article class="tl-card">
+        <header class="tl-head">
+<span class="tl-logo tl-initials" aria-hidden="true">CC</span>          <div class="tl-title">
+            <h3>Consultant (conception et supervision d&#39;enquête)</h3>
+            <p class="tl-org">Carrefour Canadien International<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
+          </div>
+          <div class="tl-meta">
+            <time datetime="2024">2024</time>
+            <span class="badge">Emploi</span>
+          </div>
+        </header>
+<div class="prose"><ul>
+<li>Conception du protocole d&rsquo;enquête et des outils de collecte (Kobo, ODK).</li>
+</ul></div>        <ul class="tags" aria-label="Mots-clés">
+<li>Kobo</li><li>ODK</li></ul>
 
-## Intérêts
+      </article>
+    </li>
+    <li class="tl-item">
+      <article class="tl-card">
+        <header class="tl-head">
+<span class="tl-logo tl-initials" aria-hidden="true">IN</span>          <div class="tl-title">
+            <h3>Chargé d&#39;études (comptabilité nationale)</h3>
+            <p class="tl-org">Institut National de la Statistique (INS)<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
+          </div>
+          <div class="tl-meta">
+            <time datetime="2022">2022 – 2024</time>
+            <span class="badge">Emploi</span>
+          </div>
+        </header>
+<div class="prose"><ul>
+<li>Migration du système de comptabilité nationale vers le SCN 2008.</li>
+<li>Coordination et analyse d&rsquo;enquêtes nationales.</li>
+<li>Production de tableaux de bord et de rapports statistiques pour les décideurs publics.</li>
+</ul></div>        <ul class="tags" aria-label="Mots-clés">
+<li>Comptabilité nationale</li><li>Enquêtes</li><li>Tableaux de bord</li></ul>
 
-- Biostatistique et génétique statistique
-- Programmation R et science des données
-- Méthodes quantitatives au service de la décision publique
+      </article>
+    </li>
+    <li class="tl-item">
+      <article class="tl-card">
+        <header class="tl-head">
+<span class="tl-logo tl-initials" aria-hidden="true">UD</span>          <div class="tl-title">
+            <h3>Chargé d&#39;enseignement (statistiques et mathématiques)</h3>
+            <p class="tl-org">Université de Kindia<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
+          </div>
+          <div class="tl-meta">
+            <time datetime="2022">2022 – 2024</time>
+            <span class="badge">Emploi</span>
+          </div>
+        </header>
+<div class="prose"><ul>
+<li>Statistiques appliquées, probabilités et méthodes quantitatives.</li>
+</ul></div>        <ul class="tags" aria-label="Mots-clés">
+<li>Enseignement</li><li>Probabilités</li></ul>
 
-## Liens
+      </article>
+    </li>
+    <li class="tl-item">
+      <article class="tl-card">
+        <header class="tl-head">
+<span class="tl-logo tl-initials" aria-hidden="true">FD</span>          <div class="tl-title">
+            <h3>Superviseur d&#39;enquête</h3>
+            <p class="tl-org">Fonds de Développement Social<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
+          </div>
+          <div class="tl-meta">
+            <time datetime="2022">2022</time>
+            <span class="badge">Emploi</span>
+          </div>
+        </header>
+<div class="prose"><ul>
+<li>Supervision d&rsquo;une enquête de terrain.</li>
+</ul></div>        <ul class="tags" aria-label="Mots-clés">
+<li>Enquêtes</li></ul>
 
-- GitHub : <https://github.com/Tenguiano-saa>
-- LinkedIn : [linkedin.com/in/saa-moussa-tenguiano](https://www.linkedin.com/in/saa-moussa-tenguiano-713b12195)
-- Courriel : [saa-moussa.tenguiano.1@ulaval.ca](mailto:saa-moussa.tenguiano.1@ulaval.ca)
-- Site publié : <https://tenguiano-saa.github.io/site-personnel/> 
+      </article>
+    </li>
+  </ol>
+</section>
 
+<section class="section wrap" id="projects" aria-labelledby="projects-title">
+  <header class="section-head">
+  <span class="section-num" aria-hidden="true">03</span>
+  <h2 id="projects-title">Projets</h2>
+</header>
+  <ul class="project-grid" data-project-grid>
+    <li class="project-card" data-category="academic">
+      <div class="project-thumb"><img src="images/thumbnails/recipe-recommender.svg" alt="Illustration du projet Tutoriel interactif sur l&#39;ACP" width="1200" height="675" loading="lazy"></div>
+      <div class="project-body">
+        <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026-12">déc. 2026</time></p>
+        <h3><a href="projets/acp.html">Tutoriel interactif sur l&#39;ACP</a></h3>
+        <p class="project-summary">Projet d&#39;équipe STT-4230/6230 : application de l&#39;ACP aux divisions de recensement du Canada (Recensement 2021) pour voir quelles provinces se ressemblent.</p>
+        <ul class="tags" aria-label="Mots-clés">
+<li>R</li><li>learnr</li><li>ACP</li></ul>
 
+        <div class="project-links">
+<a class="link-more" href="projets/acp.html">Voir le projet <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg><span class="sr-only">: Tutoriel interactif sur l&#39;ACP</span></a>          
+        </div>
+      </div>
+    </li>
+    <li class="project-card" data-category="academic">
+      <div class="project-thumb"><img src="images/thumbnails/credit-scoring.svg" alt="Illustration du projet Fonction R premiers_entre_eux()" width="1200" height="675" loading="lazy"></div>
+      <div class="project-body">
+        <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026-11">nov. 2026</time></p>
+        <h3><a href="projets/premiers.html">Fonction R premiers_entre_eux()</a></h3>
+        <p class="project-summary">Une fonction qui indique si deux entiers sont premiers entre eux, avec contrôle des entrées et tests automatiques.</p>
+        <ul class="tags" aria-label="Mots-clés">
+<li>R</li><li>Tests</li><li>Algorithme d&#39;Euclide</li></ul>
+
+        <div class="project-links">
+<a class="link-more" href="projets/premiers.html">Voir le projet <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg><span class="sr-only">: Fonction R premiers_entre_eux()</span></a>          <a class="link-chip" href="https://github.com/STT-4230-6230/portfolio-stt6230-smten/blob/main/semaines/semaine-09/scripts/premiers_entre_eux.R" rel="noopener" target="_blank"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><span>Code</span></a>
+
+        </div>
+      </div>
+    </li>
+    <li class="project-card" data-category="academic">
+      <div class="project-thumb"><img src="images/thumbnails/energy-forecast.svg" alt="Illustration du projet Communications scientifiques 2026" width="1200" height="675" loading="lazy"></div>
+      <div class="project-body">
+        <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026-10">oct. 2026</time><span class="star">À la une</span></p>
+        <h3><a href="projets/communications.html">Communications scientifiques 2026</a></h3>
+        <p class="project-summary">Présentation orale à la SSC 2026 (McMaster) et affiches à IGES 2026 et ASHG 2026 (Montréal).</p>
+        <ul class="tags" aria-label="Mots-clés">
+<li>SSC 2026</li><li>IGES 2026</li><li>ASHG 2026</li></ul>
+
+        <div class="project-links">
+<a class="link-more" href="projets/communications.html">Voir le projet <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg><span class="sr-only">: Communications scientifiques 2026</span></a>          
+        </div>
+      </div>
+    </li>
+    <li class="project-card" data-category="academic">
+      <div class="project-thumb"><img src="images/thumbnails/survey-sampling.svg" alt="Illustration du projet Variants rares et scores de risque polygéniques dans des familles" width="1200" height="675" loading="lazy"></div>
+      <div class="project-body">
+        <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026">2026</time><span class="star">À la une</span></p>
+        <h3><a href="projets/memoire.html">Variants rares et scores de risque polygéniques dans des familles</a></h3>
+        <p class="project-summary">Recherche de maîtrise : étendre RetroFun-RVS en intégrant les scores de risque polygéniques comme modificateur d&#39;effet. Direction : Alexandre Bureau.</p>
+        <ul class="tags" aria-label="Mots-clés">
+<li>R</li><li>RetroFun-RVS</li><li>PRS</li><li>Génétique statistique</li></ul>
+
+        <div class="project-links">
+<a class="link-more" href="projets/memoire.html">Voir le projet <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg><span class="sr-only">: Variants rares et scores de risque polygéniques dans des familles</span></a>          
+        </div>
+      </div>
+    </li>
+  </ul>
+  <p class="empty-filter" hidden data-empty>Aucun projet dans cette catégorie pour le moment.</p>
+</section>
+
+<section class="section wrap" id="skills" aria-labelledby="skills-title">
+  <header class="section-head">
+  <span class="section-num" aria-hidden="true">04</span>
+  <h2 id="skills-title">Compétences</h2>
+</header>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h3>Programmation et science des données</h3>
+      <ul class="tags tags-lg"><li>R et tidyverse</li><li>Quarto</li><li>Git et GitHub</li><li>Visualisation de données</li><li>Linux</li></ul>
+    </div>
+    <div class="skill-group">
+      <h3>Analyse statistique et modélisation</h3>
+      <ul class="tags tags-lg"><li>R</li><li>Stata</li><li>SPSS</li><li>EViews</li></ul>
+    </div>
+    <div class="skill-group">
+      <h3>Épidémiologie et biostatistique</h3>
+      <ul class="tags tags-lg"><li>Épidémiologie descriptive</li><li>Modèles de survie</li><li>Régression logistique</li><li>Essais cliniques</li></ul>
+    </div>
+    <div class="skill-group">
+      <h3>Collecte et gestion de données</h3>
+      <ul class="tags tags-lg"><li>Kobo Toolbox</li><li>ODK</li><li>QGIS</li></ul>
+    </div>
+    <div class="skill-group">
+      <h3>Rédaction scientifique</h3>
+      <ul class="tags tags-lg"><li>LaTeX</li><li>Beamer</li><li>PowerPoint</li></ul>
+    </div>
+    <div class="skill-group">
+      <h3>Langues</h3>
+      <ul class="tags tags-lg"><li>Français (avancé)</li><li>Anglais (débutant)</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" id="education" aria-labelledby="education-title">
+  <header class="section-head">
+  <span class="section-num" aria-hidden="true">05</span>
+  <h2 id="education-title">Formation</h2>
+</header>
+  <ol class="edu-list">
+    <li class="edu-item">
+      <p class="edu-dates">2025 – Aujourd&#39;hui</p>
+      <div>
+        <h3>Maîtrise en biostatistique</h3>
+        <p class="edu-school">Université Laval<span class="muted"> · Québec, Canada</span></p>
+<div class="prose small"><p>Génétique statistique.</p></div>      </div>
+    </li>
+    <li class="edu-item">
+      <p class="edu-dates">2022</p>
+      <div>
+        <h3>Master en évaluation d&#39;impact des politiques publiques</h3>
+        <p class="edu-school">Université Paris Dauphine-PSL<span class="muted"> · Paris, France</span></p>
+<div class="prose small"><p>Méthodes d&rsquo;évaluation quantitative et économétrique des politiques publiques.</p></div>      </div>
+    </li>
+    <li class="edu-item">
+      <p class="edu-dates">2022</p>
+      <div>
+        <h3>Diplôme d&#39;ingénieur des travaux statistiques</h3>
+        <p class="edu-school">ENSAE Dakar<span class="muted"> · Dakar, Sénégal</span></p>
+<div class="prose small"><p>Statistiques, démographie, économétrie et analyse de données. Projets : impact de la corruption sur les recettes fiscales, microsimulation fiscale, scoring bancaire, ODD et impact de la Covid-19 sur la croissance du Mali, déterminants de l&rsquo;inflation en Guinée, déficits jumeaux de la Côte d&rsquo;Ivoire.</p></div>      </div>
+    </li>
+    <li class="edu-item">
+      <p class="edu-dates">2010</p>
+      <div>
+        <h3>Maîtrise en mathématiques</h3>
+        <p class="edu-school">Université de Kindia<span class="muted"> · Kindia, Guinée</span></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="section wrap contact" id="contact" aria-labelledby="contact-title">
+  <header class="section-head">
+  <span class="section-num" aria-hidden="true">06</span>
+  <h2 id="contact-title">Contact</h2>
+</header>
+  <div class="contact-panel">
+    <p class="contact-title">Discutons</p>
+    <p class="contact-text">Ouvert aux stages, alternances et collaborations. Le plus simple pour me joindre est ci-dessous.</p>
+    <div class="actions"><a class="btn btn-primary" href="mailto:saa-moussa.tenguiano.1@ulaval.ca"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>Envoyer un e-mail</span></a>
+<a class="btn btn-ghost" href="https://www.linkedin.com/in/saa-moussa-tenguiano-713b12195" rel="noopener" target="_blank"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
+<a class="btn btn-ghost" href="https://github.com/Tenguiano-saa" rel="noopener" target="_blank"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>GitHub</span></a>
+</div>
+  </div>
+</section>
+  
+</main>
+```

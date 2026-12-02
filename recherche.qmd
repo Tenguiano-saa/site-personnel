@@ -16,7 +16,7 @@ Prise en compte de l’effet modifiant des scores de risque polygéniques lors d
 
 ### Contexte
 
-Les études de familles constituent une stratégie puissante pour détecter des associations entre variants rares et maladies complexes. Les tests d'association notamment RetroFun-RVS permettent de détexter des liens entre des variants rares et des traits tels que la schizophrénie ou le trouble bipolaire. Cependant il n'intègre pas les scores de risque polygéniques, alors que les études d’interaction suggèrent que les PRS peuvent moduler la pénétrance des variants à effet important.
+Les études de familles constituent une stratégie puissante pour détecter des associations entre variants rares et maladies complexes. Les tests d'association notamment RetroFun-RVS permettent de détecter des liens entre des variants rares et des traits tels que la schizophrénie ou le trouble bipolaire. Cependant il n'intègre pas les scores de risque polygéniques, alors que les études d’interaction suggèrent que les PRS peuvent moduler la pénétrance des variants à effet important.
 
 ### Objectif
 

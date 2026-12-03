@@ -67,7 +67,7 @@ include-after-body: journey.js.html
     <li class="tl-item">
       <article class="tl-card">
         <header class="tl-head">
-<span class="tl-logo tl-initials" aria-hidden="true">IN</span>          <div class="tl-title">
+<span class="tl-logo tl-initials" aria-hidden="true">INS</span>          <div class="tl-title">
             <h3>Chargé d&#39;études (comptabilité nationale)</h3>
             <p class="tl-org">Institut National de la Statistique (INS)<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
           </div>
@@ -88,7 +88,7 @@ include-after-body: journey.js.html
     <li class="tl-item">
       <article class="tl-card">
         <header class="tl-head">
-<span class="tl-logo tl-initials" aria-hidden="true">UD</span>          <div class="tl-title">
+<span class="tl-logo tl-initials" aria-hidden="true">UK</span>          <div class="tl-title">
             <h3>Chargé d&#39;enseignement (statistiques et mathématiques)</h3>
             <p class="tl-org">Université de Kindia<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
           </div>

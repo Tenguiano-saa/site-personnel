@@ -42,6 +42,12 @@ Mon parcours s'est construit principalement en Afrique de l'Ouest, avec un fil c
 :::
 
 ::: {.timeline-item}
+[Août 2025]{.timeline-date}
+
+**Formation en statistique génétique et épidémiologie génétique : **  STAGE, Montréal
+:::
+
+::: {.timeline-item}
 [2022]{.timeline-date}
 
 **Master en évaluation d'impact des politiques publiques : **  Université Paris Dauphine-PSL

@@ -53,3 +53,9 @@ Affiche
 :::
 
 **Tenguiano, S. M., Mangnier, L., Maziade, M., Girard, S. & Bureau, A.** (2026). *Prise en compte de l'effet modifiant des scores de risque polygéniques lors de tests d'association de variants rares avec un trait dans des familles.* American Society of Human Genetics (ASHG 2026), octobre 2026, Montréal, Canada.
+
+::: {.badge-poster}
+Affiche (à venir)
+:::
+
+**Tenguiano, S. M., Mangnier, L., Maziade, M., Girard, S. & Bureau, A.** (2026). *Prise en compte de l'effet modifiant des scores de risque polygéniques lors de tests d'association de variants rares avec un trait dans des familles.* Journée scientifique du Centre de recherche CERVO, 10 décembre 2026, Québec, Canada.

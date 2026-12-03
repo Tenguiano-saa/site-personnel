@@ -6,6 +6,7 @@ project:
     - assets/
     - images/
     - favicon.svg
+    - files/
 
 lang: fr
 

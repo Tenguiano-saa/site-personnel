@@ -48,7 +48,7 @@ include-after-body: journey.js.html
     <li class="tl-item">
       <article class="tl-card">
         <header class="tl-head">
-<span class="tl-logo tl-initials" aria-hidden="true">CC</span>          <div class="tl-title">
+<span class="tl-logo tl-initials" aria-hidden="true">CCI</span>          <div class="tl-title">
             <h3>Consultant (conception et supervision d&#39;enquête)</h3>
             <p class="tl-org">Carrefour Canadien International<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
           </div>
@@ -107,7 +107,7 @@ include-after-body: journey.js.html
     <li class="tl-item">
       <article class="tl-card">
         <header class="tl-head">
-<span class="tl-logo tl-initials" aria-hidden="true">FD</span>          <div class="tl-title">
+<span class="tl-logo tl-initials" aria-hidden="true">FDS</span>          <div class="tl-title">
             <h3>Superviseur d&#39;enquête</h3>
             <p class="tl-org">Fonds de Développement Social<span class="sep" aria-hidden="true"> · </span><span class="muted">Guinée</span></p>
           </div>

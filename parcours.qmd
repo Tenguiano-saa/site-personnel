@@ -15,7 +15,11 @@ Mon parcours s'est construit principalement en Afrique de l'Ouest, avec un fil c
 
 **Analyse statistique et modélisation**
 
-[R]{.skill-tag} [Stata]{.skill-tag} [SPSS]{.skill-tag} [EViews]{.skill-tag}
+[R]{.skill-tag} [Stata]{.skill-tag} [SPSS]{.skill-tag} [EViews]{.skill-tag} [Modèles VAR]{.skill-tag} [Modèles à correction d'erreur]{.skill-tag} [Modèles ARDL]{.skill-tag} [Variables instrumentales (IV)]{.skill-tag} [Doubles moindres carrés (DMCO)]{.skill-tag} [Données de panel]{.skill-tag}
+
+**Évaluation d'impact**
+
+[Différence de différences]{.skill-tag} [Essais randomisés (RCT)]{.skill-tag} [Régression par discontinuité]{.skill-tag} [Appariement (matching)]{.skill-tag}
 
 **Épidémiologie et biostatistique**
 

@@ -190,7 +190,11 @@ include-after-body: journey.js.html
     </div>
     <div class="skill-group">
       <h3>Analyse statistique et modélisation</h3>
-      <ul class="tags tags-lg"><li>R</li><li>Stata</li><li>SPSS</li><li>EViews</li></ul>
+      <ul class="tags tags-lg"><li>R</li><li>Stata</li><li>SPSS</li><li>EViews</li><li>Modèles VAR</li><li>Modèles à correction d&#39;erreur</li><li>Modèles ARDL</li><li>Variables instrumentales (IV)</li><li>Doubles moindres carrés (DMCO)</li><li>Données de panel</li></ul>
+    </div>
+    <div class="skill-group">
+      <h3>Évaluation d&#39;impact</h3>
+      <ul class="tags tags-lg"><li>Différence de différences</li><li>Essais randomisés (RCT)</li><li>Régression par discontinuité</li><li>Appariement (matching)</li></ul>
     </div>
     <div class="skill-group">
       <h3>Épidémiologie et biostatistique</h3>

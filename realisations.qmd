@@ -21,8 +21,7 @@ embed-resources: true
 
 **Limite ou amélioration possible :** La fonction n'accepte qu'une paire de nombres à la fois. Elle ne traite pas explicitement les valeurs manquantes (`NA`) ni les entrées non numériques : dans ces cas, R affiche sa propre erreur au lieu du message prévu. On pourrait ajouter ces vérifications, rendre la fonction vectorielle et organiser les tests avec le package `testthat`.
 
-**Trace source dans le portfolio :** [`semaines/semaine-09/scripts/premiers_entre_eux.R`](https://github.com/STT-4230-6230/portfolio-stt6230-smten/blob/main/semaines/semaine-09/scripts/premiers_entre_eux.R)
-
+**Trace source dans le portfolio :** [`semaines/semaine-09/scripts/premiers_entre_eux.R`](https://github.com/STT-4230-6230/portfolio-stt6230-smten/blob/main/semaines/semaine-09/scripts/premiers_entre_eux.R) (dépôt du cours, accessible à l'enseignant ; cette page en présente une version publique résumée).
 
 ## Réalisation 2 : projet d'équipe
 

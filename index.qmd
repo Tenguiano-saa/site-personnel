@@ -133,7 +133,7 @@ include-after-body: journey.js.html
 </header>
   <ul class="project-grid" data-project-grid>
     <li class="project-card" data-category="academic">
-      <div class="project-thumb"><img src="images/thumbnails/recipe-recommender.svg" alt="Illustration du projet Tutoriel interactif sur l&#39;ACP" width="1200" height="675" loading="lazy"></div>
+      <div class="project-thumb"><img src="images/thumbnails/acp-biplot.svg" alt="Illustration du projet Tutoriel interactif sur l&#39;ACP" width="1200" height="675" loading="lazy"></div>
       <div class="project-body">
         <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026-12">déc. 2026</time></p>
         <h3><a href="projets/acp.html">Tutoriel interactif sur l&#39;ACP</a></h3>

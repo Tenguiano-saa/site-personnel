@@ -25,24 +25,23 @@ embed-resources: true
 
 ## Réalisation 2 : projet d'équipe
 
-**Contexte :** Faire un tutoriel interactif (Projet d'équipe STT-4230/6230 (équipe 05)) `learnr` sur l'analyse en composantes principales (ACP). J'étais responsable de la collecte et  de l'application de l'ACP aux  des données réelles (sections Application, Conclusion et Références).
+**Contexte :** Dans le projet d'équipe STT-4230/6230 (équipe 05), nous avons réalisé un tutoriel interactif `learnr` sur l'analyse en composantes principales (ACP). J'étais responsable de la collecte des données et de l'application de l'ACP à des données réelles (sections Application, Conclusion et Références).
 
-**Production :** Application de l'ACP aux divisions de recensement du Canada (Recensement 2021) pour voir quelles provinces se ressemblent. 
+**Production :** Application de l'ACP aux divisions de recensement du Canada (Recensement 2021), pour voir quelles provinces se ressemblent. Le tutoriel est publié en ligne et peut être utilisé de façon interactive.
 
-**Outils :** R, `learnr`. 
+**Outils :** R, `learnr`, publication sur shinyapps.io.
 
-**Validation ou vérification :** 
+**Validation ou vérification :** Les variables ont été standardisées avant l'ACP, car elles n'ont pas la même unité. La part de variance expliquée par chaque composante a servi à choisir le nombre d'axes à interpréter. J'ai aussi vérifié que le tutoriel se lance et que la section Application s'exécute sans erreur une fois publiée.
 
-**Ce que cette réalisation démontre :** 
+**Ce que cette réalisation démontre :** Pouvoir appliquer une méthode multivariée à des données réelles, de la collecte jusqu'à l'interprétation, et l'expliquer de façon pédagogique dans un tutoriel interactif réalisé en équipe.
 
-**Limite ou amélioration possible :** 
+**Limite ou amélioration possible :** L'ACP résume les données sur quelques axes et perd une partie de l'information. Les divisions de recensement atypiques peuvent influencer les résultats. On pourrait compléter l'analyse par une classification (par exemple k-means) pour former des groupes de régions.
 
-**Trace source dans le projet :** dépôt `projet-stt4230-6230-a2026-equipe-05`, sections 5-Application et 6-Conclusion 
+**Trace source dans le projet :** dépôt `projet-stt4230-6230-a2026-equipe-05` (dépôt du cours, accessible à l'enseignant), sections 5-Application et 6-Conclusion.
 
-**Lien public, seulement si autorisé :** 
+**Lien public :** [Tutoriel interactif sur l'ACP, section Application](https://r-pour-scientifiques.shinyapps.io/tutoriel_acp/#section-application)
 
 ## Justification technique courte
-
 
 
 **Dimension avancée (STT-6230) :** 

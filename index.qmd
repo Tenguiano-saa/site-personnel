@@ -147,22 +147,7 @@ include-after-body: journey.js.html
       </div>
     </li>
     <li class="project-card" data-category="academic">
-      <div class="project-thumb"><img src="images/thumbnails/credit-scoring.svg" alt="Illustration du projet Fonction R premiers_entre_eux()" width="1200" height="675" loading="lazy"></div>
-      <div class="project-body">
-        <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026-11">nov. 2026</time></p>
-        <h3><a href="projets/premiers.html">Fonction R premiers_entre_eux()</a></h3>
-        <p class="project-summary">Une fonction qui indique si deux entiers sont premiers entre eux, avec contrôle des entrées et tests automatiques.</p>
-        <ul class="tags" aria-label="Mots-clés">
-<li>R</li><li>Tests</li><li>Algorithme d&#39;Euclide</li></ul>
-
-        <div class="project-links">
-<a class="link-more" href="projets/premiers.html">Voir le projet <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg><span class="sr-only">: Fonction R premiers_entre_eux()</span></a>          <a class="link-chip" href="https://github.com/STT-4230-6230/portfolio-stt6230-smten/blob/main/semaines/semaine-09/scripts/premiers_entre_eux.R" rel="noopener" target="_blank"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><span>Code</span></a>
-
-        </div>
-      </div>
-    </li>
-    <li class="project-card" data-category="academic">
-      <div class="project-thumb"><img src="images/thumbnails/energy-forecast.svg" alt="Illustration du projet Communications scientifiques 2026" width="1200" height="675" loading="lazy"></div>
+      <div class="project-thumb"><img src="images/thumbnails/credit-scoring.svg" alt="Illustration du projet  Communications scientifiques 2026" width="1200" height="675" loading="lazy"></div>
       <div class="project-body">
         <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026-10">oct. 2026</time><span class="star">À la une</span></p>
         <h3><a href="projets/communications.html">Communications scientifiques 2026</a></h3>

@@ -3,9 +3,15 @@ title: "Déclaration IA"
 embed-resources: true
 ---
 
-- **Outil utilisé :** 
-- **Éléments conservés :** 
-- **Vérifications effectuées :** 
-- **Modifications apportées :** 
+- **Outil utilisé :** Claude
 
+- **Tâches demandées :**
+  - adapter l'apparence du site au modèle « Journey » ;
+  - créer les images des projets (`dna-sequence.svg`, `communications-affiche.svg`, `acp-biplot.svg`) ;
+  - m'expliquer les commandes Git et Quarto pour publier le site lorsque `render` ne fonctionnait pas 
 
+- **Éléments conservés :** le design inspiré du modèle Journey
+
+- **Vérifications effectuées :** J'ai vérifié que toutes les informations du site (parcours, formations, expériences, communications) correspondent à mon CV et à mon travail réel.
+
+- **Modifications apportées :** J'ai choisi le contenu à présenter et retiré du site les éléments non pertinents.

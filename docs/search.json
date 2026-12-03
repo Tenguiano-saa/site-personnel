@@ -4,7 +4,7 @@
     "href": "declaration-ia.html",
     "title": "Déclaration IA",
     "section": "",
-    "text": "Outil utilisé :\nÉléments conservés :\nVérifications effectuées :\nModifications apportées :"
+    "text": "Outil utilisé : Claude\nTâches demandées :\n\nadapter l’apparence du site au modèle « Journey » ;\ncréer les images des projets (dna-sequence.svg, communications-affiche.svg, acp-biplot.svg) ;\nm’expliquer les commandes Git et Quarto pour publier le site lorsque render ne fonctionnait pas\n\nÉléments conservés : le design inspiré du modèle Journey\nVérifications effectuées : J’ai vérifié que toutes les informations du site (parcours, formations, expériences, communications) correspondent à mon CV et à mon travail réel.\nModifications apportées : J’ai choisi le contenu à présenter et retiré du site les éléments non pertinents."
   },
   {
     "objectID": "index.html",

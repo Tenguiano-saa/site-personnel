@@ -7,19 +7,20 @@ embed-resources: true
 
 **Contexte :** En semaine 09 du cours STT-6230, j'ai essayé d'écrire une fonction R qui indique si deux entiers strictement positifs sont premiers entre eux, c'est-à-dire si leur PGCD vaut 1.
 
-**Production :** Une fonction `premiers_entre_eux()` qui renvoie `TRUE` ou `FALSE`. Elle contient une fonction interne `pgcd()` qui applique l'algorithme d'Euclide. Elle vérifie aussi ses entrées et arrête l'exécution avec un message clair si un nombre est négatif, nul ou non entier.
+**Production :** Une fonction `premiers_entre_eux()` qui renvoie `TRUE` ou `FALSE`. Elle contient une fonction interne `pgcd()` qui applique l'algorithme d'Euclide. Elle vérifie aussi ses entrées et arrête l'exécution avec un message clair si un nombre est manquant (`NA`), négatif, nul ou non entier.
 
-**Outils :** R de base (boucle `while`, opérateur modulo `%%`, `stop()`), et `stopifnot()` et `try()` pour les tests.
+**Outils :** R de base (boucle `while`, opérateur modulo `%%`, `is.na()`, `stop()`), et `stopifnot()` et `try()` pour les tests.
 
 **Validation ou vérification :** Le script contient des tests automatiques avec `stopifnot()` :
 
 - cas où les nombres sont premiers entre eux : `(8, 15)` et `(1, 7)` ;
 - cas où ils ne le sont pas : `(12, 18)` ;
-- entrées invalides : un nombre négatif `(-3, 5)` et un nombre non entier `(2.5, 5)` doivent produire une erreur.
+- entrées invalides : un nombre négatif `(-3, 5)` et un nombre non entier `(2.5, 5)` doivent produire une erreur ;
+- valeurs manquantes : `(NA, 5)` et `(4, NA)` doivent produire une erreur dont le message mentionne `NA`.
 
 **Ce que cette réalisation démontre :** Pouvoir écrire une fonction R réutilisable qui traduit une définition mathématique en algorithme, contrôle ses entrées et s'accompagne de tests.
 
-**Limite ou amélioration possible :** La fonction n'accepte qu'une paire de nombres à la fois. Elle ne traite pas explicitement les valeurs manquantes (`NA`) ni les entrées non numériques : dans ces cas, R affiche sa propre erreur au lieu du message prévu. On pourrait ajouter ces vérifications, rendre la fonction vectorielle et organiser les tests avec le package `testthat`.
+**Limite ou amélioration possible :** La fonction n'accepte qu'une paire de nombres à la fois et ne vérifie pas que les entrées sont numériques : un texte comme `"a"` produit l'erreur de R plutôt que le message prévu. On pourrait ajouter cette vérification, rendre la fonction vectorielle et organiser les tests avec le package `testthat`.
 
 **Trace source dans le portfolio :** [`semaines/semaine-09/scripts/premiers_entre_eux.R`](https://github.com/STT-4230-6230/portfolio-stt6230-smten/blob/main/semaines/semaine-09/scripts/premiers_entre_eux.R) (dépôt du cours, accessible à l'enseignant ; cette page en présente une version publique résumée).
 

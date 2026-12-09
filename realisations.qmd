@@ -48,7 +48,7 @@ Pour la réalisation 1, j'ai choisi l'algorithme d'Euclide pour calculer le PGCD
 
 **Dimension avancée (STT-6230) :** La réalisation 1 va au-delà de l'écriture de la fonction, sur deux plans.
 
-- **Validation plus formelle.** Les tests couvrent trois familles de cas : des paires premières entre elles `(8, 15)` et `(1, 7)`, une paire qui ne l'est pas `(12, 18)`, et des entrées invalides `(-3, 5)` et `(2.5, 5)`, qui doivent produire une erreur. Les cas limites sont donc testés autant que les cas normaux.
+- **Validation plus formelle.** Les tests couvrent quatre familles de cas : des paires premières entre elles `(8, 15)` et `(1, 7)`, une paire qui ne l'est pas `(12, 18)`, des entrées invalides `(-3, 5)` et `(2.5, 5)`, et des valeurs manquantes `(NA, 5)` et `(4, NA)`, dont le message d'erreur est lui aussi vérifié. Les cas limites sont donc testés autant que les cas normaux.
 
 - **Automatisation de la vérification.** Le script `semaines/semaine-14/scripts/verification-reproduction.R` du portfolio relance la fonction et tous ses tests depuis la racine du dépôt, avec des chemins relatifs. Grâce à `tryCatch()`, il indique « SUCCÈS » ou « ÉCHEC » sans interrompre la session, puis enregistre le résultat avec la date et l'environnement R (`sessionInfo()`). N'importe qui peut ainsi refaire la vérification et obtenir une preuve datée.
 

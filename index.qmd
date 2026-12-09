@@ -137,7 +137,7 @@ include-after-body: journey.js.html
       <div class="project-body">
         <p class="project-meta"><span>Académique</span><span aria-hidden="true">·</span><time datetime="2026-12">déc. 2026</time></p>
         <h3><a href="projets/acp.html">Tutoriel interactif sur l&#39;ACP</a></h3>
-        <p class="project-summary">Projet d&#39;équipe STT-4230/6230 : </p>
+        <p class="project-summary">Projet d&#39;équipe STT-4230/6230 </p>
         <ul class="tags" aria-label="Mots-clés">
 <li>R</li><li>learnr</li><li>ACP</li></ul>
 

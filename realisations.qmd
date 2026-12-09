@@ -39,7 +39,7 @@ embed-resources: true
 
 **Trace source dans le projet :** dépôt `projet-stt4230-6230-a2026-equipe-05` (dépôt du cours, accessible à l'enseignant), sections 5-Application et 6-Conclusion.
 
-**Lien public :** [Tutoriel interactif sur l'ACP, section Application](https://r-pour-scientifiques.shinyapps.io/tutoriel_acp/#section-application)
+**Lien public :** [Tutoriel interactif sur l'ACP](https://r-pour-scientifiques.shinyapps.io/tutoriel_acp/)
 
 ## Justification technique courte
 
@@ -53,5 +53,6 @@ Pour la réalisation 1, j'ai choisi l'algorithme d'Euclide pour calculer le PGCD
 
 **Limite :** Les tests reposent sur `stopifnot()`, qui s'arrête à la première erreur. Le package `testthat` donnerait un rapport plus détaillé, test par test.
 
+## Apprentissages
 
-
+Ce cours m'a permis d'approfondir mes connaissances de R et d'écrire des fonctions plus fiables et mieux structurées : approfondir les structures de contrôle, tester et évaluer les fonctions, mesurer leurs performances, gérer les exceptions, programmer avec les méthodes S3 et organiser du code sous forme de package. J'ai aussi appris à documenter et versionner mon travail avec Git et GitHub, et à publier ce site avec Quarto.

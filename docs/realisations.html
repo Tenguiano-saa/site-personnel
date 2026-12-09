@@ -4413,7 +4413,7 @@ body { background-repeat: no-repeat !important; background-color: #e2e9e0 !impor
 <p><strong>Ce que cette réalisation démontre :</strong> Pouvoir appliquer une méthode multivariée à des données réelles, de la collecte jusqu’à l’interprétation, et l’expliquer de façon pédagogique dans un tutoriel interactif réalisé en équipe.</p>
 <p><strong>Limite ou amélioration possible :</strong> L’ACP résume les données sur quelques axes et perd une partie de l’information. Les divisions de recensement atypiques peuvent influencer les résultats. On pourrait compléter l’analyse par une classification (par exemple k-means) pour former des groupes de régions.</p>
 <p><strong>Trace source dans le projet :</strong> dépôt <code>projet-stt4230-6230-a2026-equipe-05</code> (dépôt du cours, accessible à l’enseignant), sections 5-Application et 6-Conclusion.</p>
-<p><strong>Lien public :</strong> <a href="https://r-pour-scientifiques.shinyapps.io/tutoriel_acp/#section-application">Tutoriel interactif sur l’ACP, section Application</a></p>
+<p><strong>Lien public :</strong> <a href="https://r-pour-scientifiques.shinyapps.io/tutoriel_acp/">Tutoriel interactif sur l’ACP</a></p>
 </section>
 <section id="justification-technique-courte" class="level2">
 <h2 class="anchored" data-anchor-id="justification-technique-courte">Justification technique courte</h2>
@@ -4424,6 +4424,10 @@ body { background-repeat: no-repeat !important; background-color: #e2e9e0 !impor
 <li><p><strong>Automatisation de la vérification.</strong> Le script <code>semaines/semaine-14/scripts/verification-reproduction.R</code> du portfolio relance la fonction et tous ses tests depuis la racine du dépôt, avec des chemins relatifs. Grâce à <code>tryCatch()</code>, il indique « SUCCÈS » ou « ÉCHEC » sans interrompre la session, puis enregistre le résultat avec la date et l’environnement R (<code>sessionInfo()</code>). N’importe qui peut ainsi refaire la vérification et obtenir une preuve datée.</p></li>
 </ul>
 <p><strong>Limite :</strong> Les tests reposent sur <code>stopifnot()</code>, qui s’arrête à la première erreur. Le package <code>testthat</code> donnerait un rapport plus détaillé, test par test.</p>
+</section>
+<section id="apprentissages" class="level2">
+<h2 class="anchored" data-anchor-id="apprentissages">Apprentissages</h2>
+<p>Ce cours m’a permis d’approfondir mes connaissances de R et d’écrire des fonctions plus fiables et mieux structurées : approfondir les structures de contrôle, tester et évaluer les fonctions, mesurer leurs performances, gérer les exceptions, programmer avec les méthodes S3 et organiser du code sous forme de package. J’ai aussi appris à documenter et versionner mon travail avec Git et GitHub, et à publier ce site avec Quarto.</p>
 
 
 </section>
